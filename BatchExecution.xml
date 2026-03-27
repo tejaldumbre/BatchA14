@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="Basic.IgnoreTestScript"/>
+      <class name="DDA.DifferentData"/>
+      <class name="Basic.ConfigurationAnnotation"/>
+      <class name="DDA.PrintOddEven"/>
+      <class name="Basic.DWSAssignment"/>
+      <class name="Basic.GiftCardTestCases"/>
+      <class name="Basic.TestNgMainMethod"/>
+      <class name="Basic.HybridClass"/>
+      <class name="testNgFeatures.CrossBrowserTesting"/>
+      <class name="Basic.TestAnnotation"/>
+      <class name="DDA.ExcelOddEvenUsingDdt"/>
+      <class name="DDA.CombineDataProviderAndDDT"/>
+      <class name="DDA.ReadPropertiesFile"/>
+      <class name="DDA.DataProviderAndDDTEasyWay"/>
+      <class name="DDA.RealTimeProperties"/>
+      <class name="Basic.Prioritization"/>
+      <class name="Basic.CreatingDependency"/>
+      <class name="DDA.ReadFromExcel"/>
+      <class name="Basic.TestCase1"/>
+      <class name="Basic.OrangeHRMAssignment"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

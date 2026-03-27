@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="classes" name="Test(failed)">
+    <classes>
+      <class name="DDA.CombineDataProviderAndDDT">
+        <methods>
+          <include name="reciever"/>
+        </methods>
+      </class> <!-- DDA.CombineDataProviderAndDDT -->
+      <class name="DDA.PrintOddEven">
+        <methods>
+          <include name="checkNumber"/>
+        </methods>
+      </class> <!-- DDA.PrintOddEven -->
+      <class name="Basic.CreatingDependency">
+        <methods>
+          <include name="createAccount"/>
+          <include name="deleteAccount"/>
+          <include name="updateAccount"/>
+        </methods>
+      </class> <!-- Basic.CreatingDependency -->
+      <class name="Basic.GiftCardTestCases">
+        <methods>
+          <include name="login"/>
+          <include name="openchrome"/>
+          <include name="addGiftCard"/>
+          <include name="logout"/>
+          <include name="closeBrowser"/>
+        </methods>
+      </class> <!-- Basic.GiftCardTestCases -->
+      <class name="Basic.DWSAssignment">
+        <methods>
+          <include name="afterMethod"/>
+          <include name="testCase2"/>
+          <include name="beforeMethod"/>
+          <include name="beforeClass"/>
+          <include name="afterClass"/>
+        </methods>
+      </class> <!-- Basic.DWSAssignment -->
+      <class name="DDA.DifferentData">
+        <methods>
+          <include name="reciever" invocation-numbers="0 1 2"/>
+        </methods>
+      </class> <!-- DDA.DifferentData -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
